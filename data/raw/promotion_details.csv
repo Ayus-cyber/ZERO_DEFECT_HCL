@@ -1,0 +1,4 @@
+promotion_id,promotion_name,start_date,end_date,discount_percentage,applicable_category
+101,Summer Sale,2023-06-01,2023-06-30,0.1,clothing
+102,Black Friday,2023-11-24,2023-11-30,0.2,ALL
+0,No Promo,2000-01-01,2099-12-31,0.0,NONE

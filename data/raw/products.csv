@@ -1,0 +1,51 @@
+product_id,product_name,product_category,unit_price,current_stock_level
+1.0,Electronics Item 1,Electronics,81.16,358.0
+2.0,Electronics Item 2,Electronics,44.85,81.0
+3.0,Clothing Item 3,Clothing,123.75,
+4.0,Home Item 4,Home,,224.0
+5.0,Home Item 5,Home,21.04,97.0
+6.0,Home Item 6,Home,73.4,369.0
+7.0,Electronics Item 7,,144.53,
+8.0,Electronics Item 8,Electronics,20.72,353.0
+9.0,,Beauty,168.16,303.0
+10.0,Electronics Item 10,Electronics,10.15,453.0
+11.0,,Electronics,44.85,469.0
+,Electronics Item 12,,126.21,262.0
+13.0,Home Item 13,Home,92.07,58.0
+14.0,Home Item 14,Home,109.71,179.0
+15.0,,Electronics,18.87,197.0
+16.0,Home Item 16,Home,79.61,
+17.0,,Beauty,27.22,455.0
+18.0,,,47.94,64.0
+19.0,Beauty Item 19,Beauty,196.81,140.0
+20.0,Clothing Item 20,Clothing,173.39,144.0
+21.0,Electronics Item 21,Electronics,42.4,176.0
+22.0,Home Item 22,Home,12.52,
+23.0,Beauty Item 23,Beauty,193.47,251.0
+24.0,Clothing Item 24,Clothing,83.23,355.0
+25.0,Clothing Item 25,Clothing,28.56,349.0
+26.0,Home Item 26,Home,55.79,453.0
+27.0,Home Item 27,Home,,273.0
+28.0,,Clothing,16.53,215.0
+29.0,Electronics Item 29,Electronics,84.3,
+30.0,Electronics Item 30,Electronics,135.88,11.0
+31.0,Beauty Item 31,Beauty,90.78,63.0
+32.0,Electronics Item 32,Electronics,113.87,319.0
+33.0,Clothing Item 33,Clothing,15.95,411.0
+34.0,Clothing Item 34,Clothing,157.28,171.0
+35.0,Clothing Item 35,Clothing,85.08,493.0
+36.0,Electronics Item 36,Electronics,123.6,313.0
+37.0,Beauty Item 37,Beauty,72.04,471.0
+,Electronics Item 38,Electronics,47.24,199.0
+39.0,Beauty Item 39,,71.81,217.0
+40.0,Electronics Item 40,Electronics,,376.0
+,Clothing Item 41,Clothing,167.46,419.0
+42.0,Clothing Item 42,Clothing,193.4,197.0
+43.0,Home Item 43,Home,113.11,50.0
+44.0,Electronics Item 44,Electronics,66.29,310.0
+,Electronics Item 45,Electronics,24.16,336.0
+46.0,Home Item 46,Home,90.45,138.0
+47.0,,Clothing,47.76,481.0
+48.0,Electronics Item 48,Electronics,12.68,90.0
+49.0,Home Item 49,,145.15,428.0
+50.0,,Electronics,156.54,270.0
